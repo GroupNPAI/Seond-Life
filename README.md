@@ -7,9 +7,9 @@ This repository provides the datasets and supporting materials for a technical-e
 The model integrates module degradation, residential electricity-demand growth, and utility-based replacement behavior to identify critical temporal milestones where PV systems remain technically functional but become economically or behaviorally prone to premature replacement.
 
 ---
-Figure 3 – Techno-economic simulation of consumption behavior
+Figure 4 – Techno-economic simulation of consumption behavior
 
-To generate Figure 3, which presents the computational simulation of the technical and economic outlook under three consumption patterns, two datasets were developed:
+To generate Figure 4, which presents the computational simulation of the technical and economic outlook under three consumption patterns, two datasets were developed:
 
 Sheet 1 – Time series data:
 Represents consumer behavior on a yearly basis under three scenarios:
